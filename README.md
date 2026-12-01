@@ -3,8 +3,8 @@
 Aplicación web interactiva de biotecnología azul basada en **IBM Qiskit** que utiliza el algoritmo híbrido **VQE (Variational Quantum Eigensolver)** para evaluar la estabilidad energética de compuestos bioactivos marinos. Permite analizar extractos de referencia del Mediterráneo, ajustar parámetros manuales o procesar lotes completos de laboratorio en formato **CSV / Excel**.
 
 🔗 **Prueba la aplicación en vivo aquí:** https://farmacia-marina-vqe.streamlit.app/
-<img width="1545" height="431" alt="Captura de pantalla 2026-11-22 181326" src="https://github.com/user-attachments/assets/02819531-0e8f-499a-b458-fe04d0643dad" />
 
+<img width="1647" height="934" alt="Captura de pantalla 2026-12-01 175718" src="https://github.com/user-attachments/assets/8cd408a1-cf85-4c4c-9026-4703986fc9b5" />
 
 
 
